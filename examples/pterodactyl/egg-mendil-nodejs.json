@@ -160,6 +160,16 @@
             "field_type": "text"
         },
         {
+            "name": "HTTPS proxy",
+            "description": "An HTTP proxy for Mendil's web traffic (Spotify and YouTube), e.g. http://user:password@host:3128. Use one in a country Spotify serves if every Spotify link answers \"Spotify sent nothing\". Leave empty for none.",
+            "env_variable": "HTTPS_PROXY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string|max:255",
+            "field_type": "text"
+        },
+        {
             "name": "Mendil version",
             "description": "Release to install, such as 0.7.4, or latest. Needs 0.7.4 or newer. Reinstall the server to change it.",
             "env_variable": "VERSION",

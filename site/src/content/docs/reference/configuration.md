@@ -36,6 +36,7 @@ All settings are environment variables, usually set in `.env`.
 | `YTDLP_AUTO_UPDATE` | `true` | Keep yt-dlp up to date in the background (daily, and when YouTube extraction breaks). A new version that fails a self-test is rolled back. |
 | `YTDLP_COOKIES_FILE` | | Cookies file for YouTube, see [YouTube blocks](../../guides/youtube/) |
 | `YTDLP_PROXY` | | Proxy for YouTube traffic only, e.g. `socks5://user:pass@host:1080` |
+| `HTTPS_PROXY` | | HTTP proxy for Mendil's web requests (Spotify) and yt-dlp, e.g. `http://user:pass@host:3128`; `HTTP_PROXY` works too. Mendil turns on Node's proxy support itself, so `NODE_USE_ENV_PROXY` is only needed on Node.js versions too old for that (Mendil says so in the log). See the [FAQ](../../help/faq/). |
 | `ALLOW_PRIVATE_URLS` | `false` | Let `!play` open addresses on private networks (LAN, localhost), e.g. a media server at home. Off by default, see [SECURITY.md](https://github.com/ulaski/mendil/blob/main/SECURITY.md). |
 | `VOICE_BACKEND` | per image | `classic` (official TeamSpeak client) or `native`, see [How it works](../../project/how-it-works/). Each image sets its own; only set this to run the native engine inside the classic image. |
 | `NATIVE_BITRATE` | `128` | Native engine only: Opus bitrate in kbit/s, 48 to 192 |

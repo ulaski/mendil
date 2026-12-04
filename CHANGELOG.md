@@ -8,6 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 ### Added
 - German chat messages and web panel (`BOT_LANGUAGE=de`), translated by [@LUC4R4T0R](https://github.com/LUC4R4T0R). ([#30](https://github.com/ulaski/mendil/pull/30))
 - Spanish chat messages and web panel (`BOT_LANGUAGE=es`), translated by [@bracodev](https://github.com/bracodev). ([#40](https://github.com/ulaski/mendil/pull/40))
+- Spotify through a proxy without extra settings: `HTTPS_PROXY` alone is enough now, and both Pterodactyl eggs have it as an *HTTPS proxy* variable. Before, it also needed `NODE_USE_ENV_PROXY=1`, which Pterodactyl had no way to set. ([#21](https://github.com/ulaski/mendil/issues/21))
 
 ## [0.7.5] - 2026-12-04
 
