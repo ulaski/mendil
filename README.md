@@ -34,7 +34,7 @@ In Türkiye, people at a *gazino* or *meyhane* used to write their song request 
 - 🐳 Runs as one container. You accept the TeamSpeak license and give it your server's address.
 - ⏭️ Downloads the next track while the current one plays, so songs follow each other without a gap
 - 🩹 Gets back on its feet after crashes, kicks, bans and server restarts, and after a restart it continues the song where it stopped
-- 🌍 Speaks English, German and Turkish. [Adding a language](CONTRIBUTING.md#adding-a-language) means translating the chat messages and the web panel, no code needed.
+- 🌍 Speaks English, German, Spanish and Turkish. [Adding a language](CONTRIBUTING.md#adding-a-language) means translating the chat messages and the web panel, no code needed.
 - 🩺 Tells you when a channel setting makes music sound bad or keeps it from being heard, and explains YouTube blocks
 - 🔐 Knows admins from listeners: listeners request songs and can skip or remove their own, admins control the rest. Set by TeamSpeak unique ID or server group.
 - 🖥️ Has a web panel: see what's playing, manage the queue and add songs from your browser or phone. Friends sign in with their TeamSpeak name.

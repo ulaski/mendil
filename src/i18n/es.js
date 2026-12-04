@@ -121,7 +121,7 @@ export default {
     loop: 'Modo bucle: off / track / queue',
     vol: 'Mostrar o ajustar el volumen',
     move: 'Mover una pista en cola a otra posición',
-    seek: 'Saltar a un tiempo en la pista actual (tus propias canciones; admins: cualquier)',
+    seek: 'Saltar a un tiempo en la pista actual (tus propias canciones; admins: cualquiera)',
     radio: 'Radio para cuando la cola está vacía: mostrarla, elegir una estación, o apagarla',
     join: 'Mover el bot a tu canal',
     whoami: 'Mostrar tu ID único y grupos del servidor (para control de acceso)',

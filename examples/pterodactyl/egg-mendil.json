@@ -90,12 +90,12 @@
         },
         {
             "name": "Chat language",
-            "description": "en, de or tr.",
+            "description": "en, de, es or tr.",
             "env_variable": "BOT_LANGUAGE",
             "default_value": "en",
             "user_viewable": true,
             "user_editable": true,
-            "rules": "required|string|in:en,de,tr",
+            "rules": "required|string|in:en,de,es,tr",
             "field_type": "text"
         },
         {

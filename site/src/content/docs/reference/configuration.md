@@ -14,7 +14,7 @@ All settings are environment variables, usually set in `.env`.
 | `TS3_CHANNEL` | | Channel to join, by name or path (`Games/Music`). Empty means the default channel. |
 | `TS3_CHANNEL_PASSWORD` | | Channel password |
 | `BOT_NICKNAME` | `Mendil` | Nickname |
-| `BOT_LANGUAGE` | `en` | Chat language: `en`, `de`, `tr` |
+| `BOT_LANGUAGE` | `en` | Chat language: `en`, `de`, `es`, `tr` |
 | `COMMAND_PREFIX` | `!` | Command prefix |
 | `ADMIN_UIDS` | | Comma-separated TeamSpeak unique IDs of [admins](../../guides/roles/). `!whoami` shows yours. |
 | `ADMIN_GROUPS` | | Comma-separated server group IDs of admins. If both admin lists are empty, everyone who may use the bot is an admin. |
