@@ -20,14 +20,15 @@ Paste a Spotify song, album or playlist link (`open.spotify.com/...` or `spotify
 
 If every Spotify link answers "Spotify sent nothing for this link", Spotify isn't showing its pages to your server. Spotify isn't available in every country and blocks some networks. Check from the server with `curl -s https://open.spotify.com/embed/track/5SLOJVrB9mTO4UimE6gnZw | grep -c '"data":null'`: `1` means Spotify sent the empty page. YouTube links and searches don't depend on Spotify.
 
-If that's the case, an HTTP proxy in a country Spotify serves gets Spotify links working again. Add these two lines to `.env` and restart Mendil:
+If that's the case, an HTTP proxy in a country Spotify serves gets Spotify links working again. Add it to `.env` and restart Mendil:
 
 ```
-NODE_USE_ENV_PROXY=1
 HTTPS_PROXY=http://user:password@proxy.example.com:3128
 ```
 
-It needs an HTTP proxy, not SOCKS, and Node.js 22.21 or newer (the Docker images and the Pterodactyl egg have it). yt-dlp reads `HTTPS_PROXY` too, so YouTube traffic goes through the proxy as well.
+On Pterodactyl or Pelican, put the address in the server's *HTTPS proxy* variable (Startup tab) and restart. If your egg doesn't have that variable yet, update the egg from the [Pterodactyl guide](../../guides/pterodactyl/).
+
+It has to be an HTTP proxy, not SOCKS. Mendil 0.7.5 and older also need `NODE_USE_ENV_PROXY=1` next to it. Mendil logs `web requests go through the proxy at …` when it starts with a proxy. yt-dlp reads `HTTPS_PROXY` too, so YouTube traffic goes through the proxy as well.
 
 yt-dlp supports SoundCloud and many other sites, and direct links usually work.
 
