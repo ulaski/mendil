@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ### Added
 - German chat messages and web panel (`BOT_LANGUAGE=de`), translated by [@LUC4R4T0R](https://github.com/LUC4R4T0R). ([#30](https://github.com/ulaski/mendil/pull/30))
+- Spanish chat messages and web panel (`BOT_LANGUAGE=es`), translated by [@bracodev](https://github.com/bracodev). ([#40](https://github.com/ulaski/mendil/pull/40))
 
 ## [0.7.5] - 2026-12-04
 
