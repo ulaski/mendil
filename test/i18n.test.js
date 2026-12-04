@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import { LANGUAGES, createI18n } from '../src/i18n/index.js';
 import { createCommands } from '../src/commands.js';
+import { LOOP_MODES } from '../src/player.js';
 
 function keys(obj, prefix = '') {
   return Object.entries(obj).flatMap(([k, v]) =>
@@ -91,6 +92,14 @@ for (const lang of Object.keys(LANGUAGES)) {
         seen.set(alias, canonical);
         assert.equal(commands.get(alias).names[0], canonical);
       }
+    }
+  });
+
+  // Mendil lowercases what people type and looks it up as a key, so each entry is word: 'mode'.
+  test(`${lang}: loop aliases map a lowercase word to a loop mode`, () => {
+    for (const [word, mode] of Object.entries(LANGUAGES[lang].loopAliases ?? {})) {
+      assert.equal(word, word.toLowerCase(), `"${word}" must be lowercase`);
+      assert.ok(LOOP_MODES.includes(mode), `"${word}" maps to ${JSON.stringify(mode)}, not one of ${LOOP_MODES.join(', ')}`);
     }
   });
 
