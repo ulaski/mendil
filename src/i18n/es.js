@@ -1,0 +1,176 @@
+// Spanish (Español) chat messages. Placeholders look like {name}.
+// To add a language, copy this file, translate the values and register it in ./index.js.
+export default {
+  // announcements
+  nowPlaying: '▶ Reproduciendo: {track} ({length}) — solicitado por {user}',
+  playFailed: 'No se pudo reproducir {title} — {reason}',
+  youtubeBlocked: 'YouTube está rechazando solicitudes de este servidor (a menudo bloquea IPs de centros de datos). La cola se mantiene. Cómo solucionarlo: [url]{url}[/url] — luego {prefix}resume.',
+  playbackHalted: 'La reproducción se detuvo porque las pistas siguen fallando: {reason}. La cola se mantiene — usa {prefix}resume para intentar de nuevo.',
+  live: 'en vivo',
+
+  // generic
+  unknownCommand: 'Comando desconocido. Escribe {prefix}help',
+  notAllowed: 'No tienes permiso para usar este bot.',
+  adminOnly: 'Solo los administradores pueden hacer eso.',
+  notYours: 'Solo puedes saltar o eliminar canciones que solicitaste.',
+  roles: { admin: 'admin', listener: 'oyente', none: 'sin acceso' },
+  panelCode: 'Tu código del panel web de Mendil: [b]{code}[/b]. Funciona durante 5 minutos. Si no lo pediste, ignora este mensaje.',
+  shuttingDown: 'El bot se está apagando',
+  nothingPlaying: 'Nada reproduciéndose ahora.',
+  pickRange: 'Ingresa un número entre 1 y {max}.',
+  busy: 'Estoy manejando muchas solicitudes en este momento — intenta de nuevo en un momento.',
+  panelUser: 'el panel web',
+  slowDown: 'Reduce un poco: intenta de nuevo en unos segundos.',
+  blockedUrl: 'Esa dirección está en una red privada, así que no la abriré.',
+
+  // play / queue
+  usagePlay: 'Uso: {prefix}play <enlace de YouTube o Spotify, o términos de búsqueda>',
+  queueFull: 'La cola está llena (máx {max} pistas).',
+  notFound: 'No encontrado: {reason}',
+  spotifyRefused: 'Spotify no envió nada para este enlace. O el enlace está mal, o Spotify no lo mostrará a este servidor: Spotify no está disponible en todos los países y bloquea algunas redes. Los enlaces y búsquedas de YouTube no dependen de Spotify.',
+  tooLong: 'Esa pista es muy larga (máx {max}).',
+  noResults: 'No se encontró nada.',
+  playlistAdded: 'Se agregaron {count} pistas a la cola.',
+  playlistAddedFrom: 'Se agregaron {count} pistas de {name} a la cola.',
+  tooLongSkipped: ' (omitidas {count} que eran muy largas)',
+  playingNow: 'Reproduciendo: {track} ({length})',
+  queued: 'En cola (#{position}): {track} ({length})',
+
+  // search
+  usageSearch: 'Uso: {prefix}search <términos de búsqueda>',
+  searchFailed: 'Búsqueda fallida: {reason}',
+  searchResults: 'Resultados — elige uno con {prefix}pick <número>:',
+  searchFirst: 'Busca primero con {prefix}search.',
+
+  // playback control
+  skipped: 'Saltado: {title}',
+  stopped: 'Detenido y vaciada la cola.',
+  alreadyPaused: 'Ya está en pausa.',
+  paused: 'En pausa. Usa {prefix}resume para continuar.',
+  notPaused: 'Nada está en pausa.',
+  resumed: 'Reanudado.',
+  nowPlayingDetail: 'Reproduciendo: {track} — {elapsed} / {length}{state} — solicitado por {user}',
+  pausedTag: ' [pausado]',
+
+  // queue management
+  queueEmpty: 'La cola está vacía.',
+  queueMore: '… y {count} más',
+  queueTotal: 'En cola: {count}, ~{duration} total — bucle: {loop}',
+  removed: 'Eliminado: {title}',
+  cleared: 'Cola vaciada ({count} eliminados).',
+  shuffled: 'Cola mezclada.',
+  invalidLoop: 'Modo inválido. Opciones: {modes}',
+  loopSet: 'Bucle: {mode}',
+  loopModes: { off: 'apagado', one: 'pista', all: 'cola' },
+
+  // channel self-check (posted once per channel)
+  hintCodec: 'Aviso: este canal usa {codec} (calidad {quality}), lo que hace que la música suene mal. Un administrador puede cambiar a Opus Music, calidad 10 (Editar Canal → Audio).',
+  hintQuality: 'Aviso: la calidad de audio de este canal es {quality}. Para música, un administrador puede aumentarla a 10 (Editar Canal → Audio).',
+  hintTalkPower: 'Aviso: nadie puede escucharme en este canal. Necesita power de voz {needed} y tengo {have}. Un administrador puede darme más power de voz o hacerme hablante.',
+
+  // whoami
+  whoami: '{name}: tu ID único es [b]{uid}[/b], grupos del servidor: {groups}, rol: {role}. El dueño del bot puede poner estos en ADMIN_UIDS / ADMIN_GROUPS o ALLOWED_UIDS / ALLOWED_GROUPS.',
+
+  // volume / channel
+  volume: 'Volumen: {volume}%',
+  volumeRange: 'Ingresa un valor entre 0 y 100.',
+  joined: '¡Aquí estoy!',
+  joinFailed: 'No pude unirme a tu canal: {reason}',
+  clientNotFound: 'no te encontré',
+
+  // seek / move / per-user limit
+  usageSeek: 'Uso: {prefix}seek <1:30 | 90 | +30 | -10>',
+  seeked: 'Salté a {time} de {length}.',
+  seekLive: 'No se puede adelantar ni retroceder en transmisiones en vivo ni en la radio.',
+  usageMove: 'Uso: {prefix}move <de> <a>, números entre 1 y {max} de {prefix}queue.',
+  moveNothing: 'Solo hay una pista en la cola.',
+  moved: 'Movido {title} a la posición {position}.',
+  userLimit: 'Ya tienes {max} canciones esperando en la cola. Solicita más cuando una se haya reproducido.',
+  userLimitSkipped: ' ({count} excluidas: máximo {max} canciones por persona)',
+
+  // radio
+  radioOn: '📻 Radio: {station}',
+  radioNow: '📻 {station}: {title}',
+  radioStatus: '📻 La radio está encendida: {station}. Reproduce cuando la cola esté vacía.',
+  radioIsOff: 'La radio está apagada.',
+  radioStations: 'Estaciones: {stations}. {prefix}radio <nombre o enlace> cambia, {prefix}radio off la apaga.',
+  radioNoStations: 'No hay estaciones configuradas (RADIO_STATIONS). {prefix}radio <enlace> reproduce una estación por su dirección de stream.',
+  radioUnknown: 'No hay una estación llamada "{name}". Estaciones: {stations}',
+  radioSet: '📻 Radio encendida: {station}. Reproduce cuando la cola esté vacía.',
+  radioSetLater: '📻 Radio configurada: {station}. Comienza cuando la cola esté vacía.',
+  radioTurnedOff: 'Radio apagada.',
+  radioSkip: 'Solo la radio está reproduciendo. {prefix}radio off la apaga.',
+  radioOffWords: ['apagar', 'apagado', 'cerrar', 'desactivar'],
+
+  // help
+  commandsTitle: 'Comandos:',
+  help: {
+    play: 'Reproducir o agregar al final de la cola (enlace de YouTube o Spotify, playlist, álbum o búsqueda)',
+    playnext: 'Agregar al frente de la cola',
+    search: 'Buscar en YouTube y listar 5 resultados',
+    pick: 'Encolar un resultado de {prefix}search',
+    skip: 'Saltar la pista actual',
+    stop: 'Detener y vaciar la cola',
+    pause: 'Pausar',
+    resume: 'Reanudar (también reintenta después de que la reproducción se detuvo por errores)',
+    np: 'Mostrar la pista actual',
+    queue: 'Mostrar la cola',
+    remove: 'Eliminar una pista de la cola',
+    clear: 'Vaciar la cola (la pista actual sigue reproduciéndose)',
+    shuffle: 'Mezclar la cola',
+    loop: 'Modo bucle: off / track / queue',
+    vol: 'Mostrar o ajustar el volumen',
+    move: 'Mover una pista en cola a otra posición',
+    seek: 'Saltar a un tiempo en la pista actual (tus propias canciones; admins: cualquier)',
+    radio: 'Radio para cuando la cola está vacía: mostrarla, elegir una estación, o apagarla',
+    join: 'Mover el bot a tu canal',
+    whoami: 'Mostrar tu ID único y grupos del servidor (para control de acceso)',
+    help: 'Esta lista',
+  },
+  usage: {
+    play: '<enlace | búsqueda>',
+    playnext: '<enlace | búsqueda>',
+    search: '<búsqueda>',
+    pick: '<número>',
+    remove: '<número>',
+    loop: '[off|one|all]',
+    vol: '[0-100]',
+    radio: '[nombre | enlace | off]',
+    move: '<de> <a>',
+    seek: '<1:30 | +30 | -10>',
+  },
+
+  // extra command names / loop mode names for this language (English ones always work)
+  commandAliases: {
+    // Spanish aliases for commands
+    play: ['reproducir', 'tocar', 'poner'],
+    playnext: ['próximo'],
+    search: ['buscar'],
+    pick: ['elegir', 'seleccionar'],
+    skip: ['saltar'],
+    stop: ['detener', 'parar'],
+    pause: ['pausar'],
+    resume: ['reanudar', 'continuar'],
+    np: ['reproduciendo', 'ahora'],
+    queue: ['cola', 'lista'],
+    remove: ['eliminar', 'borrar'],
+    clear: ['vaciar', 'limpiar'],
+    shuffle: ['mezclar', 'aleatorio'],
+    loop: ['bucle', 'repetir'],
+    vol: ['volumen', 'vol'],
+    move: ['mover'],
+    radio: ['radio'],
+    join: ['unir', 'entrar'],
+    whoami: ['quiensoy'],
+    help: ['ayuda', 'comandos'],
+  },
+  loopAliases: {
+    apagado: 'off',
+    desactivado: 'off',
+    una: 'one',
+    pista: 'one',
+    todas: 'all',
+    cola: 'all',
+    todo: 'all',
+  },
+};
