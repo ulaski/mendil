@@ -1,0 +1,177 @@
+// French chat messages. Placeholders look like {name}.
+// To add a language, copy this file, translate the values and register it in ./index.js.
+export default {
+  // announcements
+  nowPlaying: '▶ En lecture: {track} ({length}) — demandé par {user}',
+  playFailed: 'Impossible de lire {title} — {reason}',
+  youtubeBlocked: 'YouTube refuse les demandes de ce serveur (il bloque souvent les IPs de centres de données). La file est conservée. Comment la corriger: [url]{url}[/url] — puis {prefix}resume.',
+  playbackHalted: 'Lecture arrêtée car les pistes échouent: {reason}. La file est conservée — utilisez {prefix}resume pour réessayer.',
+  live: 'en direct',
+
+  // generic
+  unknownCommand: 'Commande inconnue. Tapez {prefix}help',
+  notAllowed: "Vous n'êtes pas autorisé à utiliser ce bot.",
+  adminOnly: 'Seuls les admins peuvent faire ça.',
+  notYours: 'Vous ne pouvez sauter ou supprimer que vos propres chansons.',
+  roles: { admin: 'admin', listener: 'auditeur', none: 'pas d\'accès' },
+  panelCode: 'Votre code pour le panel web Mendil: [b]{code}[/b]. Il fonctionne pendant 5 minutes. Si vous ne l\'avez pas demandé, ignorez ce message.',
+  shuttingDown: 'Le bot s\'arrête',
+  nothingPlaying: 'Rien en lecture.',
+  pickRange: 'Entrez un nombre entre 1 et {max}.',
+  busy: 'Je traite beaucoup de demandes — réessayez dans un instant.',
+  panelUser: 'le panel web',
+  slowDown: 'Ralentissez un peu: réessayez dans quelques secondes.',
+  blockedUrl: "Cette adresse est sur un réseau privé, donc je ne l'ouvrirai pas.",
+
+  // play / queue
+  usagePlay: 'Utilisation: {prefix}play <lien YouTube ou Spotify, ou recherche>',
+  queueFull: 'La file est pleine (max {max} pistes).',
+  notFound: 'Non trouvé: {reason}',
+  spotifyRefused: "Spotify n'a rien envoyé pour ce lien. Soit le lien est incorrect, soit Spotify ne le montrera pas à ce serveur: Spotify n'est pas disponible dans tous les pays et bloque certains réseaux. Les liens et recherches YouTube ne dépendent pas de Spotify.",
+  tooLong: 'Cette piste est trop longue (max {max}).',
+  noResults: 'Rien trouvé.',
+  playlistAdded: '{count} pistes ajoutées à la file.',
+  playlistAddedFrom: '{count} pistes de {name} ajoutées à la file.',
+  tooLongSkipped: ' ({count} trop longues, ignorées)',
+  playingNow: 'En lecture: {track} ({length})',
+  queued: 'En file (#{position}): {track} ({length})',
+
+  // search
+  usageSearch: 'Utilisation: {prefix}search <termes de recherche>',
+  searchFailed: 'Échec de la recherche: {reason}',
+  searchResults: 'Résultats — prenez-en un avec {prefix}pick <numéro>:',
+  searchFirst: 'Cherchez d\'abord avec {prefix}search.',
+
+  // playback control
+  skipped: 'Sauté: {title}',
+  stopped: 'Arrêté et file vidée.',
+  alreadyPaused: 'Déjà en pause.',
+  paused: 'En pause. Utilisez {prefix}resume pour continuer.',
+  notPaused: 'Rien en pause.',
+  resumed: 'Repris.',
+  nowPlayingDetail: 'En lecture: {track} — {elapsed} / {length}{state} — demandé par {user}',
+  pausedTag: ' [en pause]',
+
+  // queue management
+  queueEmpty: 'La file est vide.',
+  queueMore: '… et {count} de plus',
+  queueTotal: 'En file: {count}, ~{duration} total — boucle: {loop}',
+  removed: 'Supprimé: {title}',
+  cleared: 'File vidée ({count} supprimées).',
+  shuffled: 'File mélangée.',
+  invalidLoop: 'Mode invalide. Options: {modes}',
+  loopSet: 'Boucle: {mode}',
+  loopModes: { off: 'désactivée', one: 'piste', all: 'file' },
+
+  // channel self-check (posted once per channel)
+  hintCodec: 'Attention: ce canal utilise {codec} (qualité {quality}), ce qui rend la musique de mauvaise qualité. Un admin peut passer à Opus Music, qualité 10 (Éditer le canal → Audio).',
+  hintQuality: "Attention: la qualité audio de ce canal est {quality}. Pour la musique, un admin peut l'augmenter à 10 (Éditer le canal → Audio).",
+  hintTalkPower: 'Attention: personne ne peut m\'entendre dans ce canal. Il faut un talk power de {needed} et j\'ai {have}. Un admin peut me donner plus de talk power ou me rendre intervenant.',
+
+  // whoami
+  whoami: '{name}: votre ID unique est [b]{uid}[/b], groupes du serveur: {groups}, rôle: {role}. Le propriétaire du bot peut les mettre dans ADMIN_UIDS / ADMIN_GROUPS ou ALLOWED_UIDS / ALLOWED_GROUPS.',
+
+  // volume / channel
+  volume: 'Volume: {volume}%',
+  volumeRange: 'Entrez une valeur entre 0 et 100.',
+  joined: 'Me voici!',
+  joinFailed: "Impossible de rejoindre votre canal: {reason}",
+  clientNotFound: 'je ne vous ai pas trouvé',
+
+  // seek / move / per-user limit
+  usageSeek: 'Utilisation: {prefix}seek <1:30 | 90 | +30 | -10>',
+  seeked: 'Saute à {time} sur {length}.',
+  seekLive: 'Les directs et la radio ne peuvent pas être avancés.',
+  usageMove: 'Utilisation: {prefix}move <de> <vers>, numéros entre 1 et {max} de {prefix}queue.',
+  moveNothing: 'Il n\'y a qu\'une piste dans la file.',
+  moved: '{title} déplacé à la position {position}.',
+  userLimit: 'Vous avez déjà {max} chansons en attente dans la file. Demandez-en plus quand l\'une aura été lue.',
+  userLimitSkipped: ' ({count} ignorées: au max {max} chansons par personne)',
+
+  // radio
+  radioOn: '📻 Radio: {station}',
+  radioNow: '📻 {station}: {title}',
+  radioStatus: '📻 La radio est activée: {station}. Elle joue quand la file est vide.',
+  radioIsOff: 'La radio est désactivée.',
+  radioStations: 'Stations: {stations}. {prefix}radio <nom ou lien> change, {prefix}radio off désactive.',
+  radioNoStations: 'Aucune station configurée (RADIO_STATIONS). {prefix}radio <lien> joue une station par son adresse de stream.',
+  radioUnknown: 'Il n\'y a pas de station nommée "{name}". Stations: {stations}',
+  radioSet: '📻 Radio activée: {station}. Elle joue quand la file est vide.',
+  radioSetLater: '📻 Radio configurée: {station}. Elle commence quand la file est vide.',
+  radioTurnedOff: 'Radio désactivée.',
+  radioSkip: 'Seule la radio joue. {prefix}radio off désactive.',
+  radioOffWords: ['désactiver', 'désactivée', 'éteindre', 'arrêter', 'stop'],
+
+  // help
+  commandsTitle: 'Commandes:',
+  help: {
+    play: 'Lire ou ajouter à la fin de la file (lien YouTube ou Spotify, playlist, album ou recherche)',
+    playnext: 'Ajouter au début de la file',
+    search: 'Rechercher sur YouTube et lister 5 résultats',
+    pick: 'Ajouter un résultat de {prefix}search à la file',
+    skip: 'Passer la piste actuelle',
+    stop: 'Arrêter et vider la file',
+    pause: 'Pause',
+    resume: 'Reprendre (aussi après un arrêt pour erreurs)',
+    np: 'Afficher la piste actuelle',
+    queue: 'Afficher la file',
+    remove: 'Supprimer une piste de la file',
+    clear: 'Vider la file (la piste actuelle continue)',
+    shuffle: 'Mélanger la file',
+    loop: 'Mode boucle: off / piste / file',
+    vol: 'Afficher ou ajuster le volume',
+    move: 'Déplacer une piste de la file vers une autre position',
+    seek: 'Avancer à un moment de la piste actuelle (vos chansons; admins: toutes)',
+    radio: 'Radio pour quand la file est vide: afficher, choisir une station, ou désactiver',
+    join: 'Déplacer le bot vers votre canal',
+    whoami: 'Afficher votre ID unique et groupes du serveur (pour le contrôle d\'accès)',
+    help: 'Cette liste',
+  },
+  usage: {
+    play: '<lien | recherche>',
+    playnext: '<lien | recherche>',
+    search: '<recherche>',
+    pick: '<numéro>',
+    remove: '<numéro>',
+    loop: '[off|one|all]',
+    vol: '[0-100]',
+    radio: '[nom | lien | off]',
+    move: '<de> <vers>',
+    seek: '<1:30 | +30 | -10>',
+  },
+
+  // extra command names / loop mode names for this language (English ones always work)
+  commandAliases: {
+    // French aliases for commands
+    play: ['jouer', 'lire', 'mettre'],
+    search: ['chercher', 'rechercher'],
+    pick: ['choisir', 'sélectionner'],
+    skip: ['suivant', 'passer'],
+    stop: ['arrêter', 'stop'],
+    pause: ['pause'],
+    resume: ['reprendre', 'continuer'],
+    np: ['en cours', 'actuelle'],
+    queue: ['file', 'liste'],
+    remove: ['supprimer', 'retirer'],
+    clear: ['vider', 'nettoyer'],
+    shuffle: ['mélanger', 'aléatoire'],
+    loop: ['boucle', 'répéter'],
+    vol: ['volume'],
+    move: ['déplacer'],
+    join: ['rejoindre', 'entrer'],
+    whoami: ['qui suis-je', 'monid'],
+    help: ['aide', 'commandes'],
+  },
+  loopAliases: {
+    désactivé: 'off',
+    off: 'off',
+    une: 'one',
+    piste: 'one',
+    track: 'one',
+    toutes: 'all',
+    file: 'all',
+    queue: 'all',
+    tout: 'all',
+    all: 'all',
+  },
+};
