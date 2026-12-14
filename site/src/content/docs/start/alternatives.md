@@ -1,6 +1,8 @@
 ---
-title: "Mendil, SinusBot and TS3AudioBot"
-description: "How Mendil compares with SinusBot and TS3AudioBot, the other TeamSpeak music bots, so you can pick the one that fits your server."
+title: "An alternative to SinusBot and TS3AudioBot"
+description: "Looking for a SinusBot or TS3AudioBot alternative? How Mendil compares with the other TeamSpeak music bots, so you can pick the one that fits your server."
+sidebar:
+  label: "Mendil, SinusBot and TS3AudioBot"
 ---
 
 There are three music bots for TeamSpeak that people usually choose between. Here's how they differ, so you can pick the one that fits your server. What's said about the other two comes from their own documentation and repositories, checked in December 2026; links are at the end.
