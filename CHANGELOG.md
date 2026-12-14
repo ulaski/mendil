@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-14
+
+### Changed
+- Updated yt-dlp to 2026.12.6 and the image's Node.js to 26.14.0.
+
 ## [0.8.0] - 2026-12-05
 
 German and Spanish, and Spotify through a proxy on Pterodactyl.
@@ -197,7 +202,8 @@ First public version of 🧻 Mendil.
 - A `stats:` log line every 10 minutes, and `/tmp/mendil-health.json` with connection details.
 - English and Turkish chat messages (`BOT_LANGUAGE`). Adding a language means translating one file.
 
-[Unreleased]: https://github.com/ulaski/mendil/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/ulaski/mendil/compare/v0.8.1...HEAD
+[0.8.1]: https://github.com/ulaski/mendil/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/ulaski/mendil/compare/v0.7.5...v0.8.0
 [0.7.5]: https://github.com/ulaski/mendil/compare/v0.7.4...v0.7.5
 [0.7.4]: https://github.com/ulaski/mendil/compare/v0.7.3...v0.7.4
