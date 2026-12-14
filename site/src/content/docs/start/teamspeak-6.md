@@ -1,9 +1,9 @@
 ---
-title: "Music bot for TeamSpeak 6"
-description: "Mendil plays music on TeamSpeak 6 servers as well as TeamSpeak 3. What works, which engine to pick, and how to set it up."
+title: "Music bot for TeamSpeak 6 (TS6)"
+description: "Mendil is a music bot for TeamSpeak 6 (TS6) servers as well as TeamSpeak 3. What works, which engine to pick, and how to set it up."
 ---
 
-Mendil is a music bot for TeamSpeak 6 servers as well as TeamSpeak 3 servers. You set it up the same way for both: give it your server's address and, if there is one, the server password.
+Mendil is a music bot for TeamSpeak 6 (TS6) servers as well as TeamSpeak 3 servers. You set it up the same way for both: give it your server's address and, if there is one, the server password.
 
 ## What works
 
