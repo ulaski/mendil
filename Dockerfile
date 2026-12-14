@@ -14,7 +14,7 @@
 # drags in ~400 MB of shared libraries (LLVM, Mesa, ...); one static binary is ~100 MB.
 FROM mwader/static-ffmpeg:9.1@sha256:dd09509d8c2152bfa601c8c20e3dd166bde906d37951b9f7e8bbd922267f5ac9 AS static-ffmpeg
 
-FROM node:26.13.1-bookworm-slim AS base
+FROM node:26.14.0-bookworm-slim AS base
 
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
