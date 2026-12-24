@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.8.2] - 2026-12-25
+
+### Changed
+- Updated yt-dlp to 2026.12.12, with fixes for YouTube, and the native engine's TeamSpeak library (`@honeybbq/teamspeak`) to 1.0.0-beta.34.
+
+### Security
+- Updated the image's Node.js to 26.15.1, which includes the security fixes of [26.15.0](https://github.com/nodejs/node/releases/tag/v26.15.0).
+
 ## [0.8.1] - 2026-12-14
 
 ### Changed
@@ -202,7 +210,8 @@ First public version of 🧻 Mendil.
 - A `stats:` log line every 10 minutes, and `/tmp/mendil-health.json` with connection details.
 - English and Turkish chat messages (`BOT_LANGUAGE`). Adding a language means translating one file.
 
-[Unreleased]: https://github.com/ulaski/mendil/compare/v0.8.1...HEAD
+[Unreleased]: https://github.com/ulaski/mendil/compare/v0.8.2...HEAD
+[0.8.2]: https://github.com/ulaski/mendil/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/ulaski/mendil/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/ulaski/mendil/compare/v0.7.5...v0.8.0
 [0.7.5]: https://github.com/ulaski/mendil/compare/v0.7.4...v0.7.5
